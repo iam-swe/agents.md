@@ -1,0 +1,6 @@
+# Runtime resources instructions
+
+- Follow the module's existing property names and profile conventions. Keep credentials outside versioned configuration. Verify binding, defaults, and deployment overrides. Cover invalid or missing required values when the change affects startup behavior.
+- For an applied schema change, add a migration using the module's configured migration tool and naming convention. Preserve applied migrations. Verify both a fresh schema and an upgrade from representative existing data when the change affects stored records. Before removing fields or constraints, identify dependent application versions and the deployment order.
+- When old and new application versions can run at the same time, check both against the proposed schema. If a rolling deployment requires compatibility, plan the additive schema change, any backfill, and removal of obsolete columns in the agreed deployment order. Clarify that order before implementing a change that depends on it.
+- If a resource is generated, update its source and run the repository's documented generator. Record the actual generated paths, editable source, and regeneration command in the nearest applicable instructions when adopting this guide. Review generated output alongside the source change.

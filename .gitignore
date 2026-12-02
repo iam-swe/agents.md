@@ -1,0 +1,18 @@
+# OS and IDE files
+.DS_Store
+.idea/
+*.iml
+
+# Maven and Gradle build output
+target/
+build/
+.gradle/
+out/
+
+# Local logs and environment files
+*.log
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
